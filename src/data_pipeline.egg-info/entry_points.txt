@@ -1,0 +1,2 @@
+[console_scripts]
+dw-pipeline = dw_pipeline.cli:main

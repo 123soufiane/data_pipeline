@@ -1,0 +1,6 @@
+product_id,sku,name,unit_price,stock_qty
+101,SKU-101,USB-C Hub Pro,229.0,55
+104,SKU-104,Wireless Mouse,150.0,30
+105,SKU-105,Broken Price Item,-15.0,10
+106,SKU-106,Negative Stock Item,80.0,-2
+107,SKU-104,Duplicate SKU Item,120.0,5

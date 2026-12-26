@@ -1,0 +1,4 @@
+product_id,sku,name,unit_price,stock_qty
+101,SKU-101,USB-C Hub,199.0,40
+102,SKU-102,Mechanical Keyboard,549.0,18
+103,SKU-103,Laptop Stand,240.0,25
